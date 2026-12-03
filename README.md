@@ -6,7 +6,7 @@
 </picture>
 
 <a href="https://www.linkedin.com/in/hassan-shaikh-ml/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://hassan962.github.io/hassan-portfolio/"><img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio"></a>
+<a href="https://hassan962.github.io/"><img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio"></a>
 <a href="mailto:hassanshaikh962@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://leetcode.com/u/hassanshaikh962/"><img src="https://img.shields.io/badge/LeetCode-161616?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
 <a href="https://www.hackerrank.com/profile/hassanshaikh962"><img src="https://img.shields.io/badge/HackerRank-00794C?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
